@@ -25,6 +25,16 @@ rtk proxy py -m http.server 8000
 
 Open <http://localhost:8000> in a modern WebGL-capable browser.
 
+## Deploy to Vercel
+
+This is a static site, not an Angular application. The included `vercel.json` disables the build step and serves `index.html` directly. If the Vercel dashboard still shows `ng build`, open Project Settings and set:
+
+- Framework Preset: `Other`
+- Build Command: empty / disabled
+- Output Directory: `.`
+
+The `ng: command not found` error means Vercel is using an Angular build command even though this repository has no Angular CLI or `package.json`.
+
 ## Controls
 
 - Left-drag: rotate the camera
