@@ -1,49 +1,54 @@
-# Solar Engine PRO - 3D Solar System Simulation
+# Solar Engine PRO
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td style="border: 2px solid #555; padding: 10px; border-radius: 10px;">
-        <img src="img/img1.jpg" alt="3D Solar System 1" width="325">
-      </td>
-      <td style="border: 2px solid #555; padding: 10px; border-radius: 10px;">
-        <img src="img/img2.jpg" alt="3D Solar System 2" width="325">
-      </td>
-    </tr>
-  </table>
+An interactive, single-page Three.js solar-system experience with cinematic lighting, procedural worlds, orbital motion, and an astronomical HUD.
 
-  <br>
+![Solar Engine PRO preview](img/solar-engine-preview.svg)
 
-  <a href="https://html-3-d-solar-system1.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Live%20View-Click%20Here-blue?style=for-the-badge&logo=vercel" alt="Live View">
-  </a>
-  <a href="https://html-3-d-solar-system1.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Preview-Click%20Here-orange?style=for-the-badge" alt="Preview">
-  </a>
-</div>
+## Highlights
 
-**Solar Engine PRO** is a high-performance, interactive 3D simulation of our solar system developed using **Three.js**. It features realistic orbital mechanics, procedural planet textures, and a sleek HUD (Heads-Up Display) for an immersive astronomical experience.
+- HDR-style Unreal Bloom post-processing makes the Sun, corona, and atmospheric rims glow naturally.
+- Procedural canvas textures, bump maps, cloud layers, rings, moons, asteroid belts, comets, nebulae, and layered starfields are generated at runtime.
+- Click a planet to inspect its data and satellite system.
+- OrbitControls supports rotate, zoom, and pan navigation.
+- Time Warp changes orbital and rotation speed without stopping the visual simulation.
+- Cinematic Tour follows the planets automatically.
+- Ultra Quality uses device pixel ratio and stronger bloom; Performance Mode reduces GPU load for smaller devices.
+- Optional `music.mp3` audio starts after the first pointer interaction so browser autoplay policies are respected.
 
+## Run locally
 
-## 🚀 Features
+The project has no build step or package manifest. Serve the repository root so browser asset and audio rules work correctly:
 
-* **Realistic Orbits:** Accurately simulated planetary rotations and orbital paths.
-* **Procedural Textures:** Planet surfaces are generated via code (HTML5 Canvas) for a unique look without external image assets.
-* **Cinematic Tour:** An automated camera mode that zooms into and follows each planet.
-* **Interactive HUD:** Click on any planet to see its physical data, description, and moon systems.
-* **Time Warp:** Control the speed of the simulation in real-time.
-* **Visual Effects:** Includes a starfield background, asteroid belt, and a dynamic comet with a particle trail.
+```sh
+rtk proxy py -m http.server 8000
+```
 
-## 🛠️ Built With
+Open <http://localhost:8000> in a modern WebGL-capable browser.
 
-* [Three.js](https://threejs.org/) - 3D WebGL Library.
-* [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - Core Logic.
-* [HTML5/CSS3](https://developer.mozilla.org/en-US/docs/Web/HTML) - HUD Design and UI.
+## Controls
 
-## 🕹️ Controls
+- Left-drag: rotate the camera
+- Mouse wheel / pinch: zoom
+- Right-drag: pan
+- Click a planet: open its detail panel
+- `Top View`: return to the system overview
+- `Cinematic Tour`: start or stop the guided camera
+- `Ultra Quality`: toggle between the full-resolution and performance render paths
+- `Time Warp`: adjust simulation speed
 
-* **Rotate:** Left Click + Drag
-* **Zoom:** Mouse Wheel / Pinch
-* **Pan:** Right Click + Drag
-* **Interact:** Click on any planet to open the data panel.
-* **Top View:** Resets camera to a bird's-eye perspective.
+## Project structure
+
+```text
+index.html                 Markup, styles, procedural textures, Three.js scene, and interactions
+img/solar-engine-preview.svg  README hero artwork
+img/                       Additional preview images
+music.mp3                  Optional background audio
+```
+
+## Development checks
+
+There is no automated test suite. After visual changes, inspect the scene at desktop and narrow-screen widths, test planet selection, camera controls, tour mode, time warp, audio, and both quality modes. Confirm the browser console has no JavaScript or WebGL errors.
+
+## Technology
+
+The experience uses Three.js r128 from CDN scripts, OrbitControls, EffectComposer, RenderPass, UnrealBloomPass, HTML5 Canvas textures, WebGL shaders, and vanilla HTML/CSS/JavaScript. Keep new dependencies optional and compatible with the existing CDN-based setup.

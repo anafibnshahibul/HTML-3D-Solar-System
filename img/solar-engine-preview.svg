@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Solar Engine PRO preview</title>
+  <desc id="desc">A cinematic blue and gold solar system with a glowing Sun, planets, orbital paths, asteroid belt, stars, and an interface frame.</desc>
+  <defs>
+    <radialGradient id="space" cx="48%" cy="48%">
+      <stop offset="0" stop-color="#102d54"/>
+      <stop offset=".38" stop-color="#07152e"/>
+      <stop offset="1" stop-color="#01030b"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="36%" cy="30%">
+      <stop offset="0" stop-color="#fff7b0"/>
+      <stop offset=".28" stop-color="#ffd45d"/>
+      <stop offset=".7" stop-color="#ff7b18"/>
+      <stop offset="1" stop-color="#ba2b08"/>
+    </radialGradient>
+    <radialGradient id="earth" cx="32%" cy="28%">
+      <stop offset="0" stop-color="#8cf5ff"/>
+      <stop offset=".35" stop-color="#147ac7"/>
+      <stop offset=".8" stop-color="#06265e"/>
+      <stop offset="1" stop-color="#020b24"/>
+    </radialGradient>
+    <radialGradient id="jupiter" cx="35%" cy="28%">
+      <stop offset="0" stop-color="#fff1ca"/>
+      <stop offset=".4" stop-color="#d0a77b"/>
+      <stop offset=".75" stop-color="#91613f"/>
+      <stop offset="1" stop-color="#36251e"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" x2="1">
+      <stop stop-color="#071a31" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#071225" stop-opacity=".7"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="stars" width="160" height="120" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="22" r="1.2" fill="#d4f5ff" opacity=".8"/><circle cx="62" cy="80" r=".8" fill="#fff" opacity=".65"/>
+      <circle cx="132" cy="42" r="1" fill="#ffd999" opacity=".7"/><circle cx="112" cy="110" r=".65" fill="#fff" opacity=".6"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#space)"/>
+  <rect width="1200" height="675" fill="url(#stars)" opacity=".75"/>
+  <ellipse cx="550" cy="340" rx="505" ry="205" fill="#163d78" opacity=".16" filter="url(#glow)"/>
+  <g fill="none" stroke="#75d8ff" opacity=".28">
+    <ellipse cx="500" cy="338" rx="100" ry="43"/><ellipse cx="500" cy="338" rx="150" ry="64"/>
+    <ellipse cx="500" cy="338" rx="210" ry="90"/><ellipse cx="500" cy="338" rx="288" ry="123"/>
+    <ellipse cx="500" cy="338" rx="375" ry="160"/><ellipse cx="500" cy="338" rx="470" ry="200"/>
+  </g>
+  <g fill="none" stroke="#d9b37a" opacity=".33" stroke-dasharray="2 8">
+    <ellipse cx="500" cy="338" rx="330" ry="141"/><ellipse cx="500" cy="338" rx="350" ry="150"/>
+  </g>
+  <circle cx="500" cy="338" r="102" fill="#ff9d26" opacity=".18" filter="url(#glow)"/>
+  <circle cx="500" cy="338" r="57" fill="url(#sun)" filter="url(#softGlow)"/>
+  <g opacity=".55" fill="none" stroke="#ffca55" stroke-width="3">
+    <path d="M457 321c24-18 49 4 82-12M452 351c30 13 53-8 91 8M470 372c10-14 27-17 49-10"/>
+  </g>
+  <circle cx="603" cy="294" r="9" fill="#a1b4c7"/><circle cx="673" cy="360" r="13" fill="url(#earth)" filter="url(#softGlow)"/>
+  <circle cx="673" cy="360" r="18" fill="none" stroke="#70d9ff" opacity=".45"/>
+  <circle cx="763" cy="278" r="24" fill="url(#jupiter)" filter="url(#softGlow)"/>
+  <path d="M742 271c14 6 28 7 42 1M741 280c13 5 29 6 44 0M744 290c12 4 25 4 38-1" fill="none" stroke="#694836" stroke-width="4" opacity=".7"/>
+  <g transform="translate(835 399) rotate(-16)"><ellipse rx="65" ry="14" fill="none" stroke="#e9c999" stroke-width="7" opacity=".6"/><ellipse rx="62" ry="12" fill="none" stroke="#8a694c" stroke-width="3"/><circle r="26" fill="#d2b581"/></g>
+  <circle cx="914" cy="302" r="15" fill="#56d1d2"/><circle cx="1060" cy="440" r="11" fill="#8a6bff"/>
+  <g fill="#d2ecff" opacity=".85"><circle cx="270" cy="207" r="2"/><circle cx="355" cy="500" r="2"/><circle cx="980" cy="164" r="2"/><circle cx="1120" cy="250" r="1.5"/><circle cx="188" cy="403" r="1.4"/></g>
+  <g transform="translate(30 30)">
+    <rect width="1140" height="615" rx="20" fill="none" stroke="#7be8ff" stroke-opacity=".24"/>
+    <path d="M30 82h300" stroke="#7be8ff" stroke-opacity=".45"/><text x="30" y="57" fill="#e8fbff" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="5">SOLAR ENGINE</text><text x="334" y="57" fill="#ffd38a" font-family="monospace" font-size="15" letter-spacing="2">PRO / DEEP SPACE</text>
+    <rect x="830" y="25" width="260" height="48" rx="8" fill="url(#panel)" stroke="#7be8ff" stroke-opacity=".22"/><text x="850" y="45" fill="#7f9db7" font-family="monospace" font-size="10" letter-spacing="2">RENDER PIPELINE</text><text x="850" y="64" fill="#dff9ff" font-family="monospace" font-size="13">HDR BLOOM / ONLINE</text>
+    <rect x="825" y="475" width="270" height="105" rx="12" fill="url(#panel)" stroke="#7be8ff" stroke-opacity=".3"/><text x="850" y="505" fill="#ffd38a" font-family="monospace" font-size="12" letter-spacing="2">SYSTEM OVERVIEW</text><text x="850" y="530" fill="#e8fbff" font-family="Arial,sans-serif" font-size="19">12 bodies tracked</text><text x="850" y="554" fill="#86b8d2" font-family="monospace" font-size="12">ASTEROID BELT  /  ACTIVE</text>
+  </g>
+</svg>
